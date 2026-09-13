@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="title desc">
+  <title id="title">CUCM Cluster operations overview mockup</title>
+  <desc id="desc">Illustrative Zabbix dashboard with neutral mockup data. Values are examples only.</desc>
+  <rect width="1440" height="760" fill="#f4f6f8"/>
+  <rect width="1440" height="64" fill="#263238"/>
+  <text x="32" y="40" fill="#fff" font-family="Arial, sans-serif" font-size="24" font-weight="700">CUCM Cluster operations overview</text>
+  <text x="1180" y="38" fill="#cfd8dc" font-family="Arial, sans-serif" font-size="14">Mockup data · example only</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(24,88)">
+      <rect width="220" height="112" rx="6" fill="#fff" stroke="#d5dce0"/><text x="18" y="30" fill="#607d8b" font-size="14">Topology health</text><text x="18" y="76" fill="#2e7d32" font-size="34" font-weight="700">Healthy</text><circle cx="190" cy="34" r="9" fill="#43a047"/>
+    </g>
+    <g transform="translate(264,88)"><rect width="220" height="112" rx="6" fill="#fff" stroke="#d5dce0"/><text x="18" y="30" fill="#607d8b" font-size="14">Discovered / fresh nodes</text><text x="18" y="78" fill="#263238" font-size="34" font-weight="700">3 / 3</text></g>
+    <g transform="translate(504,88)"><rect width="220" height="112" rx="6" fill="#fff" stroke="#d5dce0"/><text x="18" y="30" fill="#607d8b" font-size="14">Registered hardware phones</text><text x="18" y="78" fill="#263238" font-size="34" font-weight="700">1,248</text></g>
+    <g transform="translate(744,88)"><rect width="220" height="112" rx="6" fill="#fff" stroke="#d5dce0"/><text x="18" y="30" fill="#607d8b" font-size="14">Registration baseline</text><text x="18" y="78" fill="#2e7d32" font-size="34" font-weight="700">96 %</text></g>
+    <g transform="translate(984,88)"><rect width="196" height="112" rx="6" fill="#fff" stroke="#d5dce0"/><text x="18" y="30" fill="#607d8b" font-size="14">CallManager Groups</text><text x="18" y="78" fill="#263238" font-size="34" font-weight="700">2</text></g>
+    <g transform="translate(1200,88)"><rect width="216" height="112" rx="6" fill="#fff" stroke="#d5dce0"/><text x="18" y="30" fill="#607d8b" font-size="14">Device Pools</text><text x="18" y="78" fill="#263238" font-size="34" font-weight="700">5</text></g>
+    <rect x="24" y="224" width="840" height="270" rx="6" fill="#fff" stroke="#d5dce0"/>
+    <text x="48" y="258" fill="#37474f" font-size="18" font-weight="700">Registered phones vs. seven-day baseline</text>
+    <line x1="62" y1="450" x2="830" y2="450" stroke="#b0bec5"/><line x1="62" y1="300" x2="62" y2="450" stroke="#b0bec5"/>
+    <polyline points="62,366 190,350 318,358 446,330 574,342 702,318 830,326" fill="none" stroke="#1976d2" stroke-width="4"/>
+    <polyline points="62,350 190,346 318,344 446,341 574,340 702,337 830,336" fill="none" stroke="#90a4ae" stroke-width="3" stroke-dasharray="8 6"/>
+    <text x="70" y="475" fill="#78909c" font-size="12">7 days ago</text><text x="770" y="475" fill="#78909c" font-size="12">Now</text>
+    <rect x="888" y="224" width="528" height="270" rx="6" fill="#fff" stroke="#d5dce0"/>
+    <text x="912" y="258" fill="#37474f" font-size="18" font-weight="700">Node and topology status</text>
+    <text x="912" y="300" fill="#455a64" font-size="15">cucm-pub.example.test</text><text x="1300" y="300" fill="#2e7d32" font-size="15" font-weight="700">Started</text>
+    <text x="912" y="340" fill="#455a64" font-size="15">cucm-sub1.example.test</text><text x="1300" y="340" fill="#2e7d32" font-size="15" font-weight="700">Started</text>
+    <text x="912" y="380" fill="#455a64" font-size="15">cucm-sub2.example.test</text><text x="1300" y="380" fill="#2e7d32" font-size="15" font-weight="700">Started</text>
+    <text x="912" y="430" fill="#607d8b" font-size="13">Primary group: CMG-Primary · members: 3</text>
+    <rect x="24" y="520" width="1392" height="190" rx="6" fill="#fff" stroke="#d5dce0"/>
+    <text x="48" y="554" fill="#37474f" font-size="18" font-weight="700">Current problems</text>
+    <text x="48" y="596" fill="#2e7d32" font-size="16">No active problems</text>
+    <text x="48" y="646" fill="#78909c" font-size="13">Illustration only. Replace example host names and values with your own monitored cluster.</text>
+  </g>
+</svg>

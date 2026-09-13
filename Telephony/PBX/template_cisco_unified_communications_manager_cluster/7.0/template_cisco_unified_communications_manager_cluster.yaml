@@ -10,7 +10,7 @@ zabbix_export:
       description: 'Optional agentless cluster-impact monitoring for one CUCM 15 cluster. Link once to a virtual Zabbix cluster host, not to a CUCM node. Host setup: set {$CUCM.AXL.URL} to the Publisher endpoint, {$CUCM.API.USER}, {$CUCM.API.PASSWORD}, and {$CUCM.CLUSTER.SOURCE.HOSTGROUP} (only enabled Publisher/Subscriber core-template hosts); {$CUCM.HTTP.PROXY} and {$CUCM.CLUSTER.NODE.URLS} are optional. It requires Cisco Unified Communications Manager 15 by API 7.0-9 or later on every source host: its RegisteredHardwarePhones item has the required exact node:{HOST.HOST} tag. A read-only Publisher AXL collector lists process nodes, CallManager Groups, and Device Pools, then reads each bounded group to obtain member order; each discovered node receives a bounded direct ControlCenter Cisco CallManager state check. Existing core-template RegisteredHardwarePhones values are aggregated by Zabbix, so this template does not call RISPort70 or listPhone and does not discover individual phones. It deliberately does not collect or write CUCM software versions or host inventory. Contextual {$CUCM.CLUSTER.NODE.EXPECTED:"{#NODE}"} and {$CUCM.CLUSTER.CMG.EXPECTED:"{#CMGROUP}"} opt in to node and CallManager Group alerts. Maintainer: DevYves89.'
       vendor:
         name: Zabbix
-        version: 7.0-7
+        version: 7.0-9
       groups:
         - name: Templates/Telephony
       items:
